@@ -1,1 +1,1 @@
-F11 ACC-09c head move 2026-12-21T21:13:40Z
+ACC-09c strict head move Mon Dec 21 21:15:26 UTC 2026
